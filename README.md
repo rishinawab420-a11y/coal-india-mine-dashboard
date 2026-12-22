@@ -12,11 +12,11 @@ A plain HTML, CSS, JavaScript and JSON public-information website, designed for 
 
 Every page identifies the site as unofficial. Figures are displayed only with a source and the source-reported publication date. There are no preloaded production, accident, fatality, mine, gas, employee, or contractor figures. No internal mine or ventilation plans are included.
 
-## GitHub Pages setup
+## GitHub Pages
 
-In the repository, open **Settings → Pages**, choose **GitHub Actions** as the build and deployment source, then run the **Deploy GitHub Pages** workflow or push to `main`. The deployment workflow validates JSON, Python, and JavaScript before publishing the repository root.
+GitHub Pages is configured to publish the repository root from `main`. A push to `main` triggers GitHub's Pages build and deployment. The published URL is <https://rishinawab420-a11y.github.io/coal-india-mine-dashboard/>. If Pages settings are changed, restore **Settings → Pages → Deploy from a branch → `main` / `/(root)`**.
 
-The session token could not enable Pages settings directly. An account with repository settings access must select the GitHub Actions source once. After a successful deployment, GitHub shows the site URL in the workflow run and Pages settings.
+The Pages build completed successfully for this release. Use the local validation commands below to check JSON and scripts; the standard Pages build publishes the static files.
 
 ## Daily public-data update
 
