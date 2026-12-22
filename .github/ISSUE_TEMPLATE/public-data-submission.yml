@@ -1,0 +1,54 @@
+name: Submit public mine information
+description: Propose source-linked public information for human review
+title: "[Public data] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submissions are public. Do not include employee personal data, confidential/company-only material, or internal mine/ventilation plans. Nothing is published until a maintainer verifies the public source and reviews the change.
+  - type: input
+    id: scope
+    attributes:
+      label: Area or mine
+      description: This first release is scoped to Hasdeo Area.
+      placeholder: Hasdeo Area
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source URL
+      description: Link directly to an official or otherwise reliable public source.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: published-date
+    attributes:
+      label: Source publication/reporting date
+      description: Use YYYY-MM-DD. Proposals without a dated source will not be accepted by the upload validator.
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed information
+      description: Summarize the public fact and explain where it appears in the source.
+    validations:
+      required: true
+  - type: textarea
+    id: attachment
+    attributes:
+      label: Reviewed JSON proposal attachment
+      description: Create the issue, then attach the downloaded JSON proposal in a comment.
+      placeholder: Attach the JSON file in a comment after creating this issue.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: This is public-source information; it contains no personal or confidential data, internal mine plans, or ventilation plans.
+          required: true

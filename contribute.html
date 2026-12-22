@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111916">
+  <title>Submit Public Information | Coal India Mine Information</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e8ad4c'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-size='42' font-family='Arial' font-weight='bold' fill='%23111916'%3EC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="contribute">
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">C</span><span>Coal India <small>Mine information</small></span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="areas.html">Companies &amp; mines</a><a href="mine.html">Hasdeo profile</a><a href="safety.html">Safety information</a><a class="active" href="contribute.html">Submit information</a></nav></header>
+  <main class="container">
+    <div class="unofficial"><span>UNOFFICIAL WEBSITE</span> Not by Coal India Limited. Public information only. Not for operational or safety decisions.</div>
+    <div class="page-intro"><p class="eyebrow">COMMUNITY SUBMISSION · HASDEO SCOPE</p><h1>Submit public information</h1><p>Upload a JSON proposal, check its source links and reporting dates, then send it for human review before anything is published.</p></div>
+    <section class="upload-warning"><strong>Review first · nothing publishes automatically</strong><p>Submissions go to a public GitHub issue for review. Do not upload personal information, employee records, confidential/company-only data, internal mine plans, or ventilation plans. Only submit information already available from a public source.</p></section>
+    <section class="upload-panel">
+      <label class="upload-label" for="proposal-file">Choose a JSON proposal</label>
+      <p class="upload-help">Use the template below. Each record must include a source URL and its published date. Maximum 30 records and 100 KB.</p>
+      <input id="proposal-file" type="file" accept=".json,application/json">
+      <div class="upload-actions"><button class="button button-outline" id="download-template" type="button">Download empty template</button></div>
+      <div id="upload-status" class="upload-status" role="status" aria-live="polite">No file selected.</div>
+      <div id="proposal-preview" class="proposal-preview" hidden></div>
+      <div id="proposal-actions" class="upload-actions" hidden>
+        <button class="button button-outline" id="download-proposal" type="button">Download reviewed proposal</button>
+        <a class="button button-primary" id="open-review" href="https://github.com/rishinawab420-a11y/coal-india-mine-dashboard/issues/new?template=public-data-submission.yml" target="_blank" rel="noopener noreferrer">Open GitHub review issue ↗</a>
+      </div>
+      <p class="source-note">The public site does not store or publish your selected file. After downloading the reviewed proposal, attach it to the GitHub issue you open. A maintainer must verify sources and approve changes before publication.</p>
+    </section>
+    <section class="section-block">
+      <div class="section-heading"><div><p class="eyebrow">JSON FORMAT</p><h2>One sourced record per fact</h2></div></div>
+      <pre class="json-template" id="json-example"><code>{
+  "records": [
+    {
+      "scope": "Hasdeo Area",
+      "field": "mineName",
+      "value": "Value copied from the cited public source",
+      "unit": null,
+      "sourceUrl": "https://official-or-reliable-public-source.example/",
+      "publishedDate": "YYYY-MM-DD"
+    }
+  ]
+}</code></pre>
+      <p class="source-note">Allowed fields: mineName, location, coordinates, mineType, miningMethod, leaseArea, contractor, capacity, production, reportedGas, accidents, fatalities. Numeric quantities require a unit. The example text is a format placeholder, not a mine fact.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><span>Unofficial public-information prototype</span><span>Not affiliated with Coal India Limited</span></footer>
+</body>
+</html>

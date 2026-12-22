@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111916">
+  <title>Companies &amp; Mines | Coal India Mine Information</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e8ad4c'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-size='42' font-family='Arial' font-weight='bold' fill='%23111916'%3EC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="areas">
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">C</span><span>Coal India <small>Mine information</small></span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="areas.html">Companies &amp; mines</a><a href="mine.html">Hasdeo profile</a><a href="safety.html">Safety information</a><a href="contribute.html">Submit information</a></nav></header>
+  <main class="container">
+    <div class="unofficial"><span>UNOFFICIAL WEBSITE</span> Not by Coal India Limited. Public information only. Not for operational or safety decisions.</div>
+    <div class="page-intro"><p class="eyebrow">BROWSE THE GROUP</p><h1>Company <span>›</span> Area <span>›</span> Mine</h1><p>Choose an organization and area to browse public mine information. Unverified mine lists are intentionally not filled in.</p></div>
+    <section class="filter-panel">
+      <div class="filter-grid">
+        <label>Company<select id="company-filter"><option value="SECL">SECL · South Eastern Coalfields Limited</option></select></label>
+        <label>Area<select id="area-filter"><option value="hasdeo">Hasdeo Area</option></select></label>
+        <label>Mine<select id="mine-filter" disabled><option>Public data nahi mila</option></select></label>
+      </div>
+      <p class="source-note">The company and area labels identify the requested first-release scope; official source verification for area membership is pending. See <a href="https://www.secl-cil.in/" target="_blank" rel="noopener noreferrer">SECL official website</a>.</p>
+    </section>
+    <section class="section-block">
+      <div class="section-heading"><div><p class="eyebrow">SECL / HASDEO</p><h2>Area information</h2></div><a class="button button-outline" href="mine.html">Open area profile</a></div>
+      <div class="data-grid" id="area-facts"></div>
+    </section>
+    <section class="section-block">
+      <div class="section-heading"><div><p class="eyebrow">MINE DIRECTORY</p><h2>Mines in this area</h2></div></div>
+      <div class="empty-state"><span class="empty-symbol">⌕</span><h3>Public data nahi mila</h3><p>No source-verified list of individual Hasdeo mines is available in this release. Mine names will appear here only after confirmation from an official or reliable public source.</p></div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>Unofficial public-information prototype</span><span>Not affiliated with Coal India Limited</span></footer>
+</body>
+</html>

@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "lastUpdated": null,
+    "note": "No operational figures are preloaded. Populate a figure only when a source-reported value and reporting date have both been verified.",
+    "sources": {
+      "cmpdiDailyDashboard": "https://coaldashboard.cmpdi.co.in/dashboard.php",
+      "seclOfficial": "https://www.secl-cil.in/",
+      "dgmsOfficial": "https://www.dgms.gov.in/"
+    }
+  },
+  "cilDailyMetrics": {
+    "production": {
+      "value": null,
+      "unit": null,
+      "publishedDate": null,
+      "sourceUrl": "https://coaldashboard.cmpdi.co.in/dashboard.php",
+      "retrievedAt": null
+    },
+    "offtake": {
+      "value": null,
+      "unit": null,
+      "publishedDate": null,
+      "sourceUrl": "https://coaldashboard.cmpdi.co.in/dashboard.php",
+      "retrievedAt": null
+    }
+  },
+  "hasdeoArea": {
+    "company": "SECL",
+    "area": "Hasdeo Area",
+    "mineList": null,
+    "verification": "Official area and mine-list verification pending"
+  },
+  "hasdeoMineProfile": {
+    "mineName": { "value": null, "unit": null, "sourceUrl": null, "publishedDate": null },
+    "location": { "value": null, "unit": null, "sourceUrl": null, "publishedDate": null },
+    "coordinates": null,
+    "coordinatesSource": { "sourceUrl": null, "publishedDate": null },
+    "mineType": { "value": null, "unit": null, "sourceUrl": null, "publishedDate": null },
+    "miningMethod": { "value": null, "unit": null, "sourceUrl": null, "publishedDate": null },
+    "leaseArea": { "value": null, "unit": null, "sourceUrl": null, "publishedDate": null },
+    "contractor": { "value": null, "unit": null, "sourceUrl": null, "publishedDate": null },
+    "capacity": { "value": null, "unit": null, "sourceUrl": null, "publishedDate": null },
+    "production": { "value": null, "unit": null, "sourceUrl": null, "publishedDate": null },
+    "reportedGas": { "value": null, "unit": null, "sourceUrl": null, "publishedDate": null },
+    "accidents": [],
+    "fatalities": []
+  },
+  "generalSafety": [
+    {
+      "hazard": "Roof fall",
+      "context": "Ground or roof instability can cause serious injury in underground workings.",
+      "prevention": [
+        "Follow current approved ground-control procedures and authorized instructions.",
+        "Use required inspections, support standards, and training for the specific mine.",
+        "Report changing ground conditions through the mine's established safety process."
+      ]
+    },
+    {
+      "hazard": "Gas explosion",
+      "context": "Flammable mine gas, oxygen, and an ignition source can create an explosion hazard.",
+      "prevention": [
+        "Follow current official gas-monitoring, ventilation, and ignition-control requirements.",
+        "Use only approved, maintained monitoring equipment and trained authorized personnel.",
+        "Follow mine-specific withdrawal and emergency procedures when directed."
+      ]
+    },
+    {
+      "hazard": "Inundation",
+      "context": "Unexpected water inflow can threaten workings and escape routes.",
+      "prevention": [
+        "Follow approved mine-specific water-risk management and inspection procedures.",
+        "Report water-condition changes promptly through authorized mine channels.",
+        "Know the current site emergency and evacuation instructions."
+      ]
+    },
+    {
+      "hazard": "Fire",
+      "context": "Combustible material, heat, or electrical faults may lead to fire and smoke hazards.",
+      "prevention": [
+        "Follow site fire-prevention, housekeeping, and equipment-maintenance procedures.",
+        "Use only authorized hot-work and electrical isolation processes.",
+        "Follow designated alarms, communications, and evacuation procedures."
+      ]
+    },
+    {
+      "hazard": "Dumper and vehicle accidents",
+      "context": "Large moving vehicles create collision, reversing, and pedestrian-interaction risks.",
+      "prevention": [
+        "Follow site traffic-management rules, designated routes, and access controls.",
+        "Use trained, authorized operators and required vehicle checks.",
+        "Keep clear of moving equipment and follow site communication signals."
+      ]
+    }
+  ]
+}
