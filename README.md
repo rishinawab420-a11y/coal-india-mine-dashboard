@@ -14,7 +14,7 @@ Every page identifies the site as unofficial. Figures are displayed only with a 
 
 ## GitHub Pages
 
-GitHub Pages is configured to publish the repository root from `main`. A push to `main` triggers GitHub's Pages build and deployment. The published URL is <https://rishinawab420-a11y.github.io/coal-india-mine-dashboard/>. If Pages settings are changed, restore **Settings → Pages → Deploy from a branch → `main` / `/(root)`**.
+GitHub Pages is configured to publish the repository root from `main`. A push to `main` triggers GitHub's Pages build and deployment; check **Actions → pages build and deployment** for a successful run. The published URL is <https://rishinawab420-a11y.github.io/coal-india-mine-dashboard/>. If Pages settings are changed, restore **Settings → Pages → Deploy from a branch → `main` / `/(root)`**.
 
 The Pages build completed successfully for this release. Use the local validation commands below to check JSON and scripts; the standard Pages build publishes the static files.
 
