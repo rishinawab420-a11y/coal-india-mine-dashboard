@@ -24,7 +24,7 @@ The Pages build completed successfully for this release. Use the local validatio
 
 The updater changes only CIL daily production and offtake values when it can read an explicitly dated HTML table with both metrics and explicit units. It is intentionally fail-closed: a network error, changed page layout, missing date, missing unit, or unrecognized value leaves the old value and date untouched. A new accepted figure carries its source URL, reporting date, and retrieval time in `data/operations.json`. It does not update Hasdeo mine data, safety records, or other figures.
 
-The source could not be reached from the implementation environment because external DNS resolution was unavailable. The dashboard values therefore remain `Public data nahi mila` until a dated public value is successfully parsed. Confirm the CMPDI page layout and the action's first run before relying on automatic updates.
+The source could not be reached from the implementation environment because external DNS resolution was unavailable. The first GitHub Actions run received HTTP 403 from the CMPDI dashboard. No access-control workaround is attempted; the updater leaves values and dates unchanged. Figures therefore remain `Public data nahi mila` until the publisher permits access or provides another public dated feed in a supported format.
 
 ## Local test
 
