@@ -277,7 +277,7 @@ function setupContribution() {
     anchor.href = url;
     anchor.download = filename;
     anchor.click();
-    URL.revokeObjectURL(url);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
   document.getElementById("download-template").addEventListener("click", () => download(template, "hasdeo-public-data-template.json"));
   document.getElementById("download-proposal").addEventListener("click", () => {
